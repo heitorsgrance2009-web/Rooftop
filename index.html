@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooftop Restaurant</title>
+    <link rel="shortcut icon" href="Rooftop Restaurant_files/fav.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== SITE HEADER ========== -->
+    <header class="site-header">
+        <div class="wrapper">
+            <div class="header-inner">
+                <div class="top-bar flex-between flex-center">
+
+                    <!-- Nav esquerda -->
+                    <nav class="nav-primary" aria-label="Primary left navigation">
+                        <a class="nav-link--active" href="index.html">Home</a>
+                        <a class="nav-link--default" href="">Menu</a>
+                        <a class="nav-link--default" href="">About</a>
+                    </nav>
+
+                    <!-- Logo central -->
+                    <div class="brand-logo">
+                        <a href="index.html">
+                            <img class="logo-img" src="logo.png" alt="Rooftop Logo">
+                        </a>
+                    </div>
+
+                    <!-- Nav direita -->
+                    <nav class="nav-secondary" aria-label="Primary right navigation">
+                        <button class="menu-toggle" type="button"
+                            onclick="document.getElementById('dropdown-nav').classList.toggle('open')">
+                            &#9776;
+                        </button>
+                        <ul class="nav-list" id="dropdown-nav">
+                            <li class="nav-list__item"><a class="nav-list__link nav-list__link--pages" href="">Pages</a></li>
+                            <li class="nav-list__item"><a class="nav-list__link nav-list__link--blog" href="">Blog</a></li>
+                            <li class="nav-list__item"><a class="nav-list__link" href="">Gallery</a></li>
+                        </ul>
+                    </nav>
+
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========== HERO BANNER ========== -->
+    <section class="hero-section pos-relative">
+        <div class="wrapper">
+            <div class="grid flex-center flex-justify-center">
+                <div class="hero-content grid__col--5">
+                    <h1>Rooftop</h1>
+                    <hr class="hero-divider">
+                    <p>A Fine Dinning Restaurant</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scroll down indicator -->
+    <div class="scroll-indicator">
+        <a href="#food-menu">
+            <img class="scroll-indicator__img" src="go-down.png" alt="Scroll down">
+        </a>
+    </div>
+
+    <!-- Decorative side images -->
+    <img src="book-table-bg.png" class="side-img side-img--right" alt="">
+    <img src="view-menu-bg.png" class="side-img side-img--left" alt="">
+
+    <!-- Floating action links -->
+    <div class="float-action float-action--left">
+        <p><a href="#">view menu</a></p>
+    </div>
+    <div class="float-action float-action--right">
+        <p><a href="#">book a table</a></p>
+    </div>
+
+    <!-- ========== FOOD MENU ========== -->
+    <section class="food-menu" id="food-menu">
+        <div class="wrapper">
+            <div class="grid flex-center">
+
+                <!-- Texto introdutório -->
+                <div class="grid__col--5">
+                    <div class="block-title pos-relative">
+                        <h1>
+                            Daily Food <br>
+                            Courses <br>
+                            with Drinks
+                        </h1>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                        <a href="#" class="btn-outline text-uppercase">See Full Menu</a>
+                    </div>
+                </div>
+
+                <!-- Lista de itens do menu -->
+                <div class="grid__col--7">
+                    <div class="menu-items-wrap">
+
+                        <div class="menu-category">
+                            <h3>Appetizer</h3>
+                            <ul class="dish-list">
+                                <li>
+                                    <p class="dish-item">Ham &amp; Potato Sandwiches <span>$25.00</span></p>
+                                    <p>(French bread baguette, cooked ham, potato salad)</p>
+                                </li>
+                                <li>
+                                    <p class="dish-item">Ham &amp; Potato Sandwiches <span>$25.00</span></p>
+                                    <p>(French bread baguette, cooked ham, potato salad)</p>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="menu-category">
+                            <h3>Main Courses</h3>
+                            <ul class="dish-list">
+                                <li>
+                                    <p class="dish-item">Ham &amp; Potato Sandwiches <span>$25.00</span></p>
+                                    <p>(French bread baguette, cooked ham, potato salad)</p>
+                                </li>
+                                <li>
+                                    <p class="dish-item">Ham &amp; Potato Sandwiches <span>$25.00</span></p>
+                                    <p>(French bread baguette, cooked ham, potato salad)</p>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="menu-category">
+                            <h3>Drinks &amp; Juices</h3>
+                            <ul class="dish-list">
+                                <li>
+                                    <p class="dish-item">Ham &amp; Potato Sandwiches <span>$25.00</span></p>
+                                    <p>(French bread baguette, cooked ham, potato salad)</p>
+                                </li>
+                                <li>
+                                    <p class="dish-item">Ham &amp; Potato Sandwiches <span>$25.00</span></p>
+                                    <p>(French bread baguette, cooked ham, potato salad)</p>
+                                </li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PHOTO GALLERY ========== -->
+    <section class="photo-gallery">
+        <div class="wrapper">
+            <div class="grid flex-center">
+
+                <div class="grid__col--6">
+                    <div class="gallery-item pull-up--large">
+                        <div class="gallery-item__overlay"></div>
+                        <figure>
+                            <img src="g1.jpg" class="img-responsive full-width" alt="">
+                        </figure>
+                        <div class="gallery-item__icon">
+                            <a href="Rooftop Restaurant_files/g1.jpg"><span>+</span></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid__col--5">
+                    <div class="gallery-item">
+                        <div class="gallery-item__overlay"></div>
+                        <figure>
+                            <img src="g2.jpg" class="img-responsive full-width" alt="">
+                        </figure>
+                        <div class="gallery-item__icon">
+                            <a href="Rooftop Restaurant_files/g2.jpg"><span>+</span></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid__col--5 grid__col--offset-1">
+                    <div class="gallery-item pull-up--medium">
+                        <div class="gallery-item__overlay"></div>
+                        <figure>
+                            <img src="g3.jpg" class="img-responsive full-width" alt="">
+                        </figure>
+                        <div class="gallery-item__icon">
+                            <a href="Rooftop Restaurant_files/g3.jpg"><span>+</span></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid__col--6">
+                    <div class="gallery-item">
+                        <div class="gallery-item__overlay"></div>
+                        <figure>
+                            <img src="g4.jpg" class="img-responsive full-width" alt="">
+                        </figure>
+                        <div class="gallery-item__icon">
+                            <a href="Rooftop Restaurant_files/g4.jpg"><span>+</span></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== RESERVATION FORM ========== -->
+    <section class="reservation-section">
+        <div class="wrapper">
+            <div class="grid flex-center">
+
+                <!-- Formulário -->
+                <div class="grid__col--7">
+                    <form class="reserve-form" action="#">
+                        <div class="grid">
+
+                            <div class="grid__col--12 flex-col spacing-bottom">
+                                <input name="event-name" placeholder="Event Name" class="field-input" type="text">
+                            </div>
+
+                            <div class="grid__col--6 flex-col spacing-bottom">
+                                <input name="event-date" placeholder="Event Date" class="field-input" type="text">
+                            </div>
+
+                            <div class="grid__col--6 flex-col spacing-bottom">
+                                <select name="event-time" class="field-input">
+                                    <option value="">Event Time</option>
+                                    <option value="1">05pm</option>
+                                    <option value="2">08pm</option>
+                                    <option value="3">09pm</option>
+                                </select>
+                            </div>
+
+                            <div class="grid__col--6 flex-col spacing-bottom">
+                                <select name="guests" class="field-input">
+                                    <option value="">Number of Guests</option>
+                                    <option value="1">1 Guest</option>
+                                    <option value="2">2 Guests</option>
+                                    <option value="3">3 Guests</option>
+                                </select>
+                            </div>
+
+                            <div class="grid__col--6 flex-col spacing-bottom">
+                                <input name="budget" placeholder="Budget" class="field-input" type="text">
+                            </div>
+
+                            <div class="grid__col--12 flex-col spacing-bottom">
+                                <input name="contact-name" placeholder="Contact Name" class="field-input" type="text">
+                            </div>
+
+                            <div class="grid__col--12 flex-col spacing-bottom">
+                                <input name="email" placeholder="Email Address" class="field-input" type="email">
+                            </div>
+
+                            <div class="grid__col--12 flex-col spacing-bottom">
+                                <input name="phone" placeholder="Phone Number" class="field-input" type="text">
+                            </div>
+
+                            <div class="grid__col--12 flex-col spacing-bottom">
+                                <textarea class="field-input" name="message" placeholder="Post a message"></textarea>
+                            </div>
+
+                            <div class="grid__col--12 flex-end">
+                                <button class="btn-outline btn-outline--filled spacing-top text-uppercase" type="submit">Send Request</button>
+                            </div>
+
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Texto lateral -->
+                <div class="grid__col--4 grid__col--offset-1">
+                    <div class="block-title pos-relative">
+                        <h1>
+                            Book a <br>
+                            Table or <br>
+                            Rooms for <br>
+                            private <br>
+                            dining
+                        </h1>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CHEF'S QUOTES ========== -->
+    <section class="quotes-section">
+        <div class="wrapper">
+            <div class="grid flex-center">
+
+                <div class="grid__col--5">
+                    <div class="block-title pos-relative">
+                        <h1>
+                            Chef's <br>
+                            Quotes
+                        </h1>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                        <img src="signature.png" class="img-responsive" alt="">
+                    </div>
+                </div>
+
+                <div class="grid__col--6 grid__col--offset-1">
+                    <div class="pull-up--small">
+                        <img class="chef-photo img-responsive" src="chefs-quotes.jpg" alt="">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CALL TO ACTION ========== -->
+    <section class="wrapper section-top-only">
+        <div class="cta-block pos-relative">
+            <div class="grid flex-justify-center">
+                <div class="grid__col--12 no-padding">
+                    <div class="cta-card">
+                        <img src="Rooftop Restaurant_files/callaction-bg.jpg" class="img-responsive" alt="">
+                        <div class="cta-card__text text-center">
+                            <h3>Main Course</h3>
+                            <p>Chicken Steak with garlic bread &amp; Fries</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="contact-section section-padding">
+        <div class="wrapper">
+            <div class="grid flex-center">
+
+                <!-- Mapa -->
+                <div class="grid__col--6">
+                    <div id="location-map">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2989.098!2d-81.796!3d41.482!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDHCsDI4JzU1LjIiTiA4McKwNDcnNDUuNiJX!5e0!3m2!1sen!2sus!4v1234567890"
+                            width="100%"
+                            height="400"
+                            style="border:0;"
+                            allowfullscreen=""
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- Informações de contato -->
+                <div class="grid__col--5 grid__col--offset-1">
+                    <div class="block-title pos-relative">
+                        <h1>
+                            Rooftop <br>
+                            Fine Dinning <br>
+                            Restaurant
+                        </h1>
+                        <div class="contact-group spacing-bottom-lg">
+                            <p>432 Wyandotte Ave, Lakewood, OH, 44107</p>
+                            <p>432 Wyandotte Ave, Lakewood, OH, 44107</p>
+                        </div>
+                        <div class="contact-group spacing-bottom-lg">
+                            <p>012 44 (216) 785-9346</p>
+                            <p>012 44 (216) 785-9346</p>
+                            <p>012 44 (216) 785-9346</p>
+                        </div>
+                        <div class="contact-email">
+                            <p>info@rooftoprestaurant.co.uk</p>
+                            <p>support@rooftoprestaurant.com</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="site-footer section-padding">
+        <div class="wrapper">
+            <div class="grid">
+
+                <div class="grid__col--2">
+                    <div class="footer-widget">
+                        <h4>Top Products</h4>
+                        <ul>
+                            <li><a href="#">Managed Website</a></li>
+                            <li><a href="#">Manage Reputation</a></li>
+                            <li><a href="#">Power Tools</a></li>
+                            <li><a href="#">Marketing Service</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="grid__col--2">
+                    <div class="footer-widget">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#">Jobs</a></li>
+                            <li><a href="#">Brand Assets</a></li>
+                            <li><a href="#">Investor Relations</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="grid__col--2">
+                    <div class="footer-widget">
+                        <h4>Features</h4>
+                        <ul>
+                            <li><a href="#">Jobs</a></li>
+                            <li><a href="#">Brand Assets</a></li>
+                            <li><a href="#">Investor Relations</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="grid__col--2">
+                    <div class="footer-widget">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="#">Guides</a></li>
+                            <li><a href="#">Research</a></li>
+                            <li><a href="#">Experts</a></li>
+                            <li><a href="#">Agencies</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="grid__col--4">
+                    <div class="footer-widget">
+                        <h4>Newsletter</h4>
+                        <p>Stay update with our latest</p>
+                        <div class="newsletter-form">
+                            <input type="email" class="newsletter-input" placeholder="Enter Email Address">
+                            <div class="newsletter-btn-wrap">
+                                <button class="newsletter-btn" type="submit">
+                                    <i class="fa fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Footer bottom bar -->
+            <div class="footer-bar grid flex-between flex-center">
+                <p class="footer-copy no-margin grid__col--6">Copyright &copy; 2018 All rights reserved | Template by Colorlib</p>
+                <div class="grid__col--6 footer-icons">
+                    <a href="#"><i class="fa fa-facebook"></i></a>
+                    <a href="#"><i class="fa fa-twitter"></i></a>
+                    <a href="#"><i class="fa fa-dribbble"></i></a>
+                    <a href="#"><i class="fa fa-behance"></i></a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>
